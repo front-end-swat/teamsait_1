@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - CERCA TROVA</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                
+                
+                <nav class="main-nav">
+                    <a href="index.html">ГЛАВНАЯ</a>
+                    <a href="catalog.html">КАТАЛОГ</a>
+                    <a href="contact.html">КОНТАКТЫ</a>
+                  <a href="about.html">О НАС</a>
+                </nav>
+                
+                <a href="index.html" class="logo">CERCA TROVA</a>
+                
+                <!-- Универсальный блок header-actions для всех страниц: -->
+<div class="header-actions">
+    <button class="icon-btn search-btn">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="8" cy="8" r="6.5" stroke="currentColor"/>
+            <line x1="13" y1="13" x2="18" y2="18" stroke="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn delivery-btn" onclick="window.location.href='delivery.html'" title="Доставка">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M15 5H18L20 8V14H16M16 14H1V4H16V14ZM16 14V18H12V14M4 14V18H8V14" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="5.5" cy="15.5" r="1.5" fill="currentColor"/>
+            <circle cx="13.5" cy="15.5" r="1.5" fill="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn favorites-btn" onclick="window.location.href='favorites.html'">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 17.5L8.5 16.2C4 12.1 1 9.4 1 6.1C1 3.4 3.1 1.5 5.8 1.5C7.4 1.5 9 2.3 10 3.5C11 2.3 12.6 1.5 14.2 1.5C16.9 1.5 19 3.4 19 6.1C19 9.4 16 12.1 11.5 16.2L10 17.5Z" stroke="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn cart-btn" onclick="window.location.href='cart.html'">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M1 1H4L6 13H16L19 4H5" stroke="currentColor"/>
+            <circle cx="7" cy="17" r="1" fill="currentColor"/>
+            <circle cx="15" cy="17" r="1" fill="currentColor"/>
+        </svg>
+        <span class="cart-count">0</span>
+    </button>
+</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" id="closeMenu">&times;</button>
+            <nav class="mobile-nav">
+                <a href="catalog.html">КАТАЛОГ</a>
+                <a href="#">SALE</a>
+                <a href="#">НОВАЯ КОЛЛЕКЦИЯ</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="delivery.html">ДОСТАВКА</a>
+                <a href="#">О НАС</a>
+                <a href="#">КОНТАКТЫ</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Breadcrumbs -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span>Каталог обуви</span>
+        </div>
+    </section>
+
+    <!-- Catalog Header -->
+    <section class="catalog-header">
+        <div class="container">
+            <h1 class="catalog-title">КАТАЛОГ ОБУВИ</h1>
+            
+            <div class="catalog-filters">
+                <div class="filter-row">
+                    <button class="filter-btn active" data-filter="all">ВСЕ МОДЕЛИ</button>
+                    <button class="filter-btn" data-filter="derbi">ДЕРБИ</button>
+                    <button class="filter-btn" data-filter="lofery">ЛОФЕРЫ</button>
+                    <button class="filter-btn" data-filter="makasiny">МОКАСИНЫ</button>
+                    <button class="filter-btn" data-filter="brogi">БРОГИ</button>
+                </div>
+                
+                <div class="filter-row">
+                    <select class="filter-select">
+                        <option value="popular">ПО ПОПУЛЯРНОСТИ</option>
+                        <option value="price-asc">ПО ВОЗРАСТАНИЮ ЦЕНЫ</option>
+                        <option value="price-desc">ПО УБЫВАНИЮ ЦЕНЫ</option>
+                        <option value="new">НОВИНКИ</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Products -->
+    <section class="catalog-section">
+        <div class="container">
+            <div class="product-grid-catalog">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Logo Section -->
+    <section class="brand-section">
+        <div class="container">
+            <h2 class="brand-logo">RECCA AVTOR</h2>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">ПОКУПАТЕЛЮ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">О НАС</a></li>
+                        <li><a href="#">КОНТАКТЫ</a></li>
+                        <li><a href="delivery.html">ДОСТАВКА И ОПЛАТА</a></li>
+                        <li><a href="#">РАЗМЕРНАЯ СЕТКА</a></li>
+                        <li><a href="#">УХОД ЗА ОБУВЬЮ</a></li>
+                        <li><a href="#">ГАРАНТИЯ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">СОЦСЕТИ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">ВКОНТАКТЕ</a></li>
+                        <li><a href="#">ТЕЛЕГРАМ-КАНАЛ</a></li>
+                        <li><a href="#">YOUTUBE-КАНАЛ</a></li>
+                        <li><a href="#">INSTAGRAM</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">КОНТАКТЫ</h4>
+                    <ul class="footer-links">
+                        <li class="footer-contact">Онлайн-магазин обуви:</li>
+                        <li><a href="tel:+78001001534">+7 (800) 100-15-34</a></li>
+                        <li class="footer-contact">Шоурум в Москве:</li>
+                        <li><a href="tel:+78004721212">+7 (800) 472-12-12</a></li>
+                        <li class="footer-contact">Консьерж-сервис:</li>
+                        <li><a href="tel:+78004373639">+7 (800) 437-36-39</a></li>
+                       
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 CERCA TROVA - Магазин премиальной обуви. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="./js/catalog.js"></script>
+</body>
+</html>

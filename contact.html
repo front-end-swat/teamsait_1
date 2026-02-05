@@ -1,0 +1,403 @@
+<!-- file name: contact.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - CERCA TROVA</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                
+                <nav class="main-nav">
+                    <a href="index.html">ГЛАВНАЯ</a>
+                    <a href="catalog.html">КАТАЛОГ</a>
+                    <a href="contact.html">КОНТАКТЫ</a>
+                    <a href="about.html">О НАС</a>
+                </nav>
+                
+                <a href="index.html" class="logo">CERCA TROVA</a>
+                
+               <div class="header-actions">
+    <button class="icon-btn search-btn">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="8" cy="8" r="6.5" stroke="currentColor"/>
+            <line x1="13" y1="13" x2="18" y2="18" stroke="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn delivery-btn" onclick="window.location.href='delivery.html'" title="Доставка">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M15 5H18L20 8V14H16M16 14H1V4H16V14ZM16 14V18H12V14M4 14V18H8V14" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="5.5" cy="15.5" r="1.5" fill="currentColor"/>
+            <circle cx="13.5" cy="15.5" r="1.5" fill="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn favorites-btn" onclick="window.location.href='favorites.html'">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 17.5L8.5 16.2C4 12.1 1 9.4 1 6.1C1 3.4 3.1 1.5 5.8 1.5C7.4 1.5 9 2.3 10 3.5C11 2.3 12.6 1.5 14.2 1.5C16.9 1.5 19 3.4 19 6.1C19 9.4 16 12.1 11.5 16.2L10 17.5Z" stroke="currentColor"/>
+        </svg>
+    </button>
+    <button class="icon-btn cart-btn" onclick="window.location.href='cart.html'">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M1 1H4L6 13H16L19 4H5" stroke="currentColor"/>
+            <circle cx="7" cy="17" r="1" fill="currentColor"/>
+            <circle cx="15" cy="17" r="1" fill="currentColor"/>
+        </svg>
+        <span class="cart-count">0</span>
+    </button>
+</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" id="closeMenu">&times;</button>
+            <nav class="mobile-nav">
+                <a href="catalog.html">КАТАЛОГ</a>
+                <a href="#">SALE</a>
+                <a href="#">НОВАЯ КОЛЛЕКЦИЯ</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="delivery.html">ДОСТАВКА</a>
+                <a href="about.html">О НАС</a>
+                <a href="contact.html" class="active">КОНТАКТЫ</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Breadcrumbs -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span>Контакты</span>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1 class="contact-hero-title">КОНТАКТЫ</h1>
+                <p class="contact-hero-subtitle">Свяжитесь с нами любым удобным способом. Мы всегда готовы помочь!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Основная контактная информация -->
+                <div class="contact-main">
+                    <h2 class="contact-section-title">Контактная информация</h2>
+                    
+                    <div class="contact-cards">
+                        <!-- Онлайн-магазин -->
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-icon">🛒</div>
+                                <h3>Онлайн-магазин</h3>
+                            </div>
+                            <div class="contact-card-body">
+                                <p class="contact-description">Заказы, консультации по товарам, отслеживание доставки</p>
+                                <div class="contact-info">
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Телефон:</span>
+                                        <a href="tel:+78001001534" class="info-value">+7 (800) 100-15-34</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Email:</span>
+                                        <a href="mailto:orders@cerca-trova.ru" class="info-value">orders@cerca-trova.ru</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Время работы:</span>
+                                        <span class="info-value">Ежедневно 9:00 - 21:00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Шоурум Москва -->
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-icon">🏢</div>
+                                <h3>Шоурум в Москве</h3>
+                            </div>
+                            <div class="contact-card-body">
+                                <p class="contact-description">Примерка, индивидуальный подбор, консультации стилиста</p>
+                                <div class="contact-info">
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Адрес:</span>
+                                        <span class="info-value">ул. Тверская, 12, Москва</span>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Телефон:</span>
+                                        <a href="tel:+78004721212" class="info-value">+7 (800) 472-12-12</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Время работы:</span>
+                                        <span class="info-value">Пн-Пт: 10:00-21:00<br>Сб-Вс: 11:00-20:00</span>
+                                    </div>
+                                </div>
+                               
+                            </div>
+                        </div>
+
+                        <!-- Шоурум СПб -->
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-icon">🏢</div>
+                                <h3>Шоурум в Санкт-Петербурге</h3>
+                            </div>
+                            <div class="contact-card-body">
+                                <p class="contact-description">Примерка, индивидуальный подбор, консультации стилиста</p>
+                                <div class="contact-info">
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Адрес:</span>
+                                        <span class="info-value">Невский проспект, 45, Санкт-Петербург</span>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Телефон:</span>
+                                        <a href="tel:+78005551234" class="info-value">+7 (800) 555-12-34</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Время работы:</span>
+                                        <span class="info-value">Пн-Пт: 10:00-21:00<br>Сб-Вс: 11:00-20:00</span>
+                                    </div>
+                                </div>
+                               
+                            </div>
+                        </div>
+
+                        <!-- Консьерж-сервис -->
+                        <div class="contact-card">
+                            <div class="contact-card-header">
+                                <div class="contact-icon">⭐</div>
+                                <h3>Консьерж-сервис</h3>
+                            </div>
+                            <div class="contact-card-body">
+                                <p class="contact-description">Персональный шоппер, организация примерки на дом, корпоративные заказы</p>
+                                <div class="contact-info">
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Телефон:</span>
+                                        <a href="tel:+78004373639" class="info-value">+7 (800) 437-36-39</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Email:</span>
+                                        <a href="mailto:concierge@cerca-trova.ru" class="info-value">concierge@cerca-trova.ru</a>
+                                    </div>
+                                    <div class="contact-info-item">
+                                        <span class="info-label">Время работы:</span>
+                                        <span class="info-value">По предварительной записи</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div class="contact-form-section">
+                    <h2 class="contact-section-title">Форма обратной связи</h2>
+                    <p class="form-description">Заполните форму ниже, и наш менеджер свяжется с вами в течение 2 часов</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Тема обращения *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Выберите тему</option>
+                                <option value="order">Вопрос по заказу</option>
+                                <option value="delivery">Вопрос по доставке</option>
+                                <option value="product">Вопрос по товару</option>
+                                <option value="fitting">Запись на примерку</option>
+                                <option value="return">Возврат/обмен</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Опишите ваш вопрос подробно..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">
+                                Я согласен на обработку персональных данных в соответствии с 
+                                <a href="#" class="privacy-link">политикой конфиденциальности</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Отправить сообщение</button>
+                    </form>
+                    
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Сообщение отправлено!</h3>
+                        <p>Спасибо за обращение. Наш менеджер свяжется с вами в течение 2 часов.</p>
+                        <button class="btn-secondary" id="sendAnother">Отправить еще одно сообщение</button>
+                    </div>
+                </div>
+
+                <!-- Часто задаваемые вопросы -->
+                <div class="faq-section">
+                    <h2 class="contact-section-title">Часто задаваемые вопросы</h2>
+                    
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Как забрать заказ из шоурума?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Вы можете забрать заказ из любого шоурума CERCA TROVA. При оформлении заказа выберите "Самовывоз" и укажите удобный шоурум. Когда заказ будет готов, вы получите SMS-уведомление.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Можно ли примерить обувь перед покупкой?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Да, в наших шоурумах вы можете примерить любую модель из каталога. Также доступна услуга "Примерка на дом" - консультант привезет до 5 пар обуви для примерки в удобное для вас время.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Как обменять или вернуть обувь?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Вы можете обменять или вернуть обувь в течение 14 дней с момента получения. Обувь должна сохранять товарный вид, без следов носки. Подробнее в разделе "Возврат и обмен".</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Есть ли доставка в другие города?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Да, мы осуществляем доставку по всей России через транспортные компании СДЭК, ПЭК и DHL. Стоимость и сроки доставки рассчитываются индивидуально.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Социальные сети -->
+                <div class="social-section">
+                    <h2 class="contact-section-title">Мы в социальных сетях</h2>
+                    <p class="social-description">Подписывайтесь на нас, чтобы быть в курсе новинок, акций и специальных предложений</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link instagram">
+                            <span class="social-icon">📷</span>
+                            <span class="social-name">Instagram</span>
+                            <span class="social-handle">@cercatrova_ru</span>
+                        </a>
+                        
+                        <a href="#" class="social-link vk">
+                            <span class="social-icon">👥</span>
+                            <span class="social-name">ВКонтакте</span>
+                            <span class="social-handle">@cercatrova</span>
+                        </a>
+                        
+                        <a href="#" class="social-link telegram">
+                            <span class="social-icon">✈️</span>
+                            <span class="social-name">Telegram</span>
+                            <span class="social-handle">@cerca_trova_bot</span>
+                        </a>
+                        
+                        <a href="#" class="social-link youtube">
+                            <span class="social-icon">🎬</span>
+                            <span class="social-name">YouTube</span>
+                            <span class="social-handle">CERCA TROVA</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Logo Section -->
+    <section class="brand-section">
+        <div class="container">
+            <h2 class="brand-logo">RECCA AVTOR</h2>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">ПОКУПАТЕЛЮ</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О НАС</a></li>
+                        <li><a href="contact.html">КОНТАКТЫ</a></li>
+                        <li><a href="delivery.html">ДОСТАВКА И ОПЛАТА</a></li>
+                        <li><a href="#">РАЗМЕРНАЯ СЕТКА</a></li>
+                        <li><a href="#">УХОД ЗА ОБУВЬЮ</a></li>
+                        <li><a href="#">ГАРАНТИЯ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">СОЦСЕТИ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">ВКОНТАКТЕ</a></li>
+                        <li><a href="#">ТЕЛЕГРАМ-КАНАЛ</a></li>
+                        <li><a href="#">YOUTUBE-КАНАЛ</a></li>
+                        <li><a href="#">INSTAGRAM</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">КОНТАКТЫ</h4>
+                    <ul class="footer-links">
+                        <li class="footer-contact">Онлайн-магазин обуви:</li>
+                        <li><a href="tel:+78001001534">+7 (800) 100-15-34</a></li>
+                        <li class="footer-contact">Шоурум в Москве:</li>
+                        <li><a href="tel:+78004721212">+7 (800) 472-12-12</a></li>
+                        <li class="footer-contact">Консьерж-сервис:</li>
+                        <li><a href="tel:+78004373639">+7 (800) 437-36-39</a></li>
+                       
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 CERCA TROVA - Магазин премиальной обуви. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доставка и оплата - CERCA TROVA</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                
+                <nav class="main-nav">
+                    <a href="index.html">ГЛАВНАЯ</a>
+                    <a href="catalog.html">КАТАЛОГ</a>
+                    <a href="contact.html">КОНТАКТЫ</a>
+                    <a href="about.html">О НАС</a>
+                </nav>
+                
+                <a href="index.html" class="logo">CERCA TROVA</a>
+                
+                <!-- Универсальный блок header-actions для всех страниц: -->
+                <div class="header-actions">
+                    <button class="icon-btn search-btn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="8" cy="8" r="6.5" stroke="currentColor"/>
+                            <line x1="13" y1="13" x2="18" y2="18" stroke="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="icon-btn delivery-btn active" onclick="window.location.href='delivery.html'" title="Доставка">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M15 5H18L20 8V14H16M16 14H1V4H16V14ZM16 14V18H12V14M4 14V18H8V14" stroke="currentColor" stroke-width="1.2"/>
+                            <circle cx="5.5" cy="15.5" r="1.5" fill="currentColor"/>
+                            <circle cx="13.5" cy="15.5" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="icon-btn favorites-btn" onclick="window.location.href='favorites.html'">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 17.5L8.5 16.2C4 12.1 1 9.4 1 6.1C1 3.4 3.1 1.5 5.8 1.5C7.4 1.5 9 2.3 10 3.5C11 2.3 12.6 1.5 14.2 1.5C16.9 1.5 19 3.4 19 6.1C19 9.4 16 12.1 11.5 16.2L10 17.5Z" stroke="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="icon-btn cart-btn" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M1 1H4L6 13H16L19 4H5" stroke="currentColor"/>
+                            <circle cx="7" cy="17" r="1" fill="currentColor"/>
+                            <circle cx="15" cy="17" r="1" fill="currentColor"/>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <button class="close-menu" id="closeMenu">&times;</button>
+            <nav class="mobile-nav">
+                <a href="catalog.html">КАТАЛОГ</a>
+                <a href="#">SALE</a>
+                <a href="#">НОВАЯ КОЛЛЕКЦИЯ</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="delivery.html" class="active">ДОСТАВКА</a>
+                <a href="about.html">О НАС</a>
+                <a href="contact.html">КОНТАКТЫ</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Breadcrumbs -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span>Доставка и оплата</span>
+        </div>
+    </section>
+
+    <!-- Delivery Hero -->
+    <section class="delivery-hero">
+        <div class="container">
+            <div class="delivery-hero-content">
+                <h1 class="delivery-hero-title">ДОСТАВКА И ОПЛАТА</h1>
+                <p class="delivery-hero-subtitle">Удобные способы получения заказа и безопасные варианты оплаты</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Content -->
+    <section class="delivery-content">
+        <div class="container">
+            <div class="delivery-grid">
+                <!-- Доставка -->
+                <div class="delivery-section">
+                    <h2 class="delivery-section-title">Способы доставки</h2>
+                    
+                    <div class="delivery-cards">
+                        <!-- Курьерская доставка по Москве -->
+                        <div class="delivery-card">
+                            <div class="delivery-card-header">
+                                <div class="delivery-icon">🚗</div>
+                                <h3>Курьерская доставка по Москве</h3>
+                            </div>
+                            <div class="delivery-card-body">
+                                <div class="delivery-info">
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Стоимость:</span>
+                                        <span class="info-value">Бесплатно при заказе от 10 000 ₽</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Срок доставки:</span>
+                                        <span class="info-value">1-2 рабочих дня</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Время доставки:</span>
+                                        <span class="info-value">10:00 - 22:00 ежедневно</span>
+                                    </div>
+                                </div>
+                                <p class="delivery-description">
+                                    Доставка осуществляется курьерской службой CERCA TROVA. 
+                                    Вы можете выбрать удобный интервал времени для получения заказа.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Доставка по России -->
+                        <div class="delivery-card">
+                            <div class="delivery-card-header">
+                                <div class="delivery-icon">📦</div>
+                                <h3>Доставка по России</h3>
+                            </div>
+                            <div class="delivery-card-body">
+                                <div class="delivery-info">
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Стоимость:</span>
+                                        <span class="info-value">От 500 ₽ (зависит от региона)</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Срок доставки:</span>
+                                        <span class="info-value">3-7 рабочих дней</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Службы доставки:</span>
+                                        <span class="info-value">СДЭК, Boxberry</span>
+                                    </div>
+                                </div>
+                                <p class="delivery-description">
+                                    Доставка осуществляется через проверенные транспортные компании. 
+                                    После отправки заказа вы получите трек-номер для отслеживания.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Самовывоз из шоурума -->
+                        <div class="delivery-card">
+                            <div class="delivery-card-header">
+                                <div class="delivery-icon">🏢</div>
+                                <h3>Самовывоз из шоурума</h3>
+                            </div>
+                            <div class="delivery-card-body">
+                                <div class="delivery-info">
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Стоимость:</span>
+                                        <span class="info-value">Бесплатно</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Время получения:</span>
+                                        <span class="info-value">В течение 2 часов после подтверждения</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Адреса шоурумов:</span>
+                                        <span class="info-value">Москва, СПб</span>
+                                    </div>
+                                </div>
+                                <p class="delivery-description">
+                                    Вы можете забрать заказ самостоятельно из любого нашего шоурума. 
+                                    При получении заказа возможна примерка и консультация стилиста.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Примерка на дом -->
+                        <div class="delivery-card">
+                            <div class="delivery-card-header">
+                                <div class="delivery-icon">⭐</div>
+                                <h3>Примерка на дом (Москва)</h3>
+                            </div>
+                            <div class="delivery-card-body">
+                                <div class="delivery-info">
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Стоимость:</span>
+                                        <span class="info-value">3 000 ₽ (при покупке — бесплатно)</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Время примерки:</span>
+                                        <span class="info-value">По предварительной записи</span>
+                                    </div>
+                                    <div class="delivery-info-item">
+                                        <span class="info-label">Модели для примерки:</span>
+                                        <span class="info-value">До 5 пар обуви</span>
+                                    </div>
+                                </div>
+                                <p class="delivery-description">
+                                    Наш персональный консультант привезет до 5 пар обуви для примерки в удобное для вас время. 
+                                    Услуга доступна в пределах МКАД.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Оплата -->
+                <div class="payment-section">
+                    <h2 class="delivery-section-title">Способы оплаты</h2>
+                    
+                    <div class="payment-cards">
+                        <!-- Оплата онлайн -->
+                        <div class="payment-card">
+                            <div class="payment-card-header">
+                                <div class="payment-icon">💳</div>
+                                <h3>Оплата онлайн</h3>
+                            </div>
+                            <div class="payment-card-body">
+                                <div class="payment-methods">
+                                    <span class="payment-method">Банковские карты</span>
+                                    <span class="payment-method">Apple Pay</span>
+                                    <span class="payment-method">Google Pay</span>
+                                    <span class="payment-method">ЮMoney</span>
+                                </div>
+                                <p class="payment-description">
+                                    Безопасная оплата через защищенное соединение. 
+                                    Мы принимаем карты Visa, Mastercard, Мир.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Оплата при получении -->
+                        <div class="payment-card">
+                            <div class="payment-card-header">
+                                <div class="payment-icon">📱</div>
+                                <h3>Оплата при получении</h3>
+                            </div>
+                            <div class="payment-card-body">
+                                <div class="payment-methods">
+                                    <span class="payment-method">Наличные</span>
+                                    <span class="payment-method">Картой курьеру</span>
+                                    <span class="payment-method">Терминал в шоуруме</span>
+                                </div>
+                                <p class="payment-description">
+                                    Оплатите заказ наличными или картой при получении. 
+                                    Для корпоративных клиентов доступна оплата по счету.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Рассрочка -->
+                        <div class="payment-card">
+                            <div class="payment-card-header">
+                                <div class="payment-icon">⏳</div>
+                                <h3>Рассрочка и кредит</h3>
+                            </div>
+                            <div class="payment-card-body">
+                                <div class="payment-methods">
+                                    <span class="payment-method">Карта рассрочки "Халва"</span>
+                                    <span class="payment-method">Tinkoff Рассрочка</span>
+                                    <span class="payment-method">Сбербанк Рассрочка</span>
+                                </div>
+                                <p class="payment-description">
+                                    Покупка в рассрочку на 4-12 месяцев без переплат. 
+                                    Доступно для заказов от 5 000 ₽.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Часто задаваемые вопросы -->
+                <div class="faq-section">
+                    <h2 class="delivery-section-title">Вопросы о доставке и оплате</h2>
+                    
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Как отследить отправленный заказ?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>После отправки заказа вы получите SMS и email с трек-номером для отслеживания. 
+                                Также вы можете отслеживать статус заказа в личном кабинете на сайте.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Можно ли изменить адрес доставки после оформления заказа?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Да, вы можете изменить адрес доставки до момента отправки заказа. 
+                                Для этого свяжитесь с нами по телефону или через онлайн-чат.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Есть ли доставка в выходные дни?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Да, курьерская доставка по Москве осуществляется ежедневно с 10:00 до 22:00. 
+                                Для других городов сроки доставки зависят от графика работы транспортной компании.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Как происходит оплата при примерке на дом?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Вы оплачиваете только те модели, которые решили оставить. 
+                                При отказе от покупки взимается только стоимость услуги примерки — 3 000 ₽.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Какие документы предоставляются при покупке?
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>При каждой покупке вы получаете кассовый чек и гарантийный талон. 
+                                Для юридических лиц предоставляются все необходимые бухгалтерские документы.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сроки возврата -->
+                <div class="return-section">
+                    <h2 class="delivery-section-title">Возврат и обмен</h2>
+                    
+                    <div class="return-info">
+                        <div class="return-card">
+                            <h3>Условия возврата</h3>
+                            <ul class="return-list">
+                                <li>Срок возврата — 14 дней с момента получения заказа</li>
+                                <li>Обувь должна сохранять товарный вид</li>
+                                <li>Не должно быть следов носки и повреждений</li>
+                                <li>Должны быть сохранены все бирки и упаковка</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="return-card">
+                            <h3>Процесс возврата</h3>
+                            <ol class="return-process">
+                                <li>Заполните заявление на возврат на сайте или в шоуруме</li>
+                                <li>Передайте товар курьеру или привезите в шоурум</li>
+                                <li>Проверка товара занимает 1-3 рабочих дня</li>
+                                <li>Возврат денежных средств осуществляется в течение 10 рабочих дней</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-support">
+                        <p>По вопросам возврата и обмена обращайтесь:</p>
+                        <a href="tel:+78001001534" class="support-phone">+7 (800) 100-15-34</a>
+                        <a href="mailto:returns@cerca-trova.ru" class="support-email">returns@cerca-trova.ru</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Logo Section -->
+    <section class="brand-section">
+        <div class="container">
+            <h2 class="brand-logo">RECCA AVTOR</h2>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">ПОКУПАТЕЛЮ</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О НАС</a></li>
+                        <li><a href="contact.html">КОНТАКТЫ</a></li>
+                        <li><a href="delivery.html">ДОСТАВКА И ОПЛАТА</a></li>
+                        <li><a href="#">РАЗМЕРНАЯ СЕТКА</a></li>
+                        <li><a href="#">УХОД ЗА ОБУВЬЮ</a></li>
+                        <li><a href="#">ГАРАНТИЯ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">СОЦСЕТИ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">ВКОНТАКТЕ</a></li>
+                        <li><a href="#">ТЕЛЕГРАМ-КАНАЛ</a></li>
+                        <li><a href="#">YOUTUBE-КАНАЛ</a></li>
+                        <li><a href="#">INSTAGRAM</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">КОНТАКТЫ</h4>
+                    <ul class="footer-links">
+                        <li class="footer-contact">Онлайн-магазин обуви:</li>
+                        <li><a href="tel:+78001001534">+7 (800) 100-15-34</a></li>
+                        <li class="footer-contact">Шоурум в Москве:</li>
+                        <li><a href="tel:+78004721212">+7 (800) 472-12-12</a></li>
+                        <li class="footer-contact">Консьерж-сервис:</li>
+                        <li><a href="tel:+78004373639">+7 (800) 437-36-39</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 CERCA TROVA - Магазин премиальной обуви. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/delivery.js"></script>
+</body>
+</html>

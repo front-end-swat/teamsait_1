@@ -254,7 +254,7 @@ function initFAQAccordion() {
             } else {
                 item.classList.add('active');
                 answer.style.maxHeight = answer.scrollHeight + 'px';
-                icon.textContent = '−';
+                icon.textContent = '=';
             }
         });
     });
